@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying report below."
+title: "MicroMouse-LineMaze"
+type: software
+authors:
+  - family-names: "Bhandari"
+    given-names: "Prashant"
+    email: "santhprashant@gmail.com"
+  - family-names: "Regmi"
+    given-names: "Aabiskar"
+  - family-names: "Sapkota"
+    given-names: "Sanjog"
+  - family-names: "Gupta"
+    given-names: "Siddartha"
+repository-code: "https://github.com/prashantbhandary/MicroMouse-LineMaze"
+url: "https://www.researchgate.net/publication/418397168"
+doi: "10.13140/RG.2.2.27563.68649"
+date-released: "2025-09-01"
+preferred-citation:
+  type: report
+  title: "Design of a Line-Maze Micromouse with PD Line Following and In-Run Path Simplification: Four Hardware Revisions and Competition Results"
+  authors:
+    - family-names: "Bhandari"
+      given-names: "Prashant"
+      email: "santhprashant@gmail.com"
+    - family-names: "Regmi"
+      given-names: "Aabiskar"
+    - family-names: "Sapkota"
+      given-names: "Sanjog"
+    - family-names: "Gupta"
+      given-names: "Siddartha"
+  institution:
+    name: "Robotics Club, IOE Pashchimanchal Campus, Tribhuvan University"
+  year: 2025
+  month: 9
+  url: "https://www.researchgate.net/publication/418397168"
+  doi: "10.13140/RG.2.2.27563.68649"

@@ -3,8 +3,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/Platform-Arduino%20%7C%20ESP32-blue)](https://github.com/prashantbhandary/Meshmerize-MicroMouse-)
 [![KiCad](https://img.shields.io/badge/PCB-KiCad-green)](https://www.kicad.org/)
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.27563.68649-blue)](https://doi.org/10.13140/RG.2.2.27563.68649)
 
 > **A comprehensive autonomous line-following and maze-solving robot project featuring multiple hardware iterations, advanced algorithms, and professional PCB designs.**
+
+## Paper
+This project is described in a technical report:
+**Design of a Line-Maze Micromouse with PD Line Following and In-Run Path Simplification: Four Hardware Revisions and Competition Results** — **Prashant Bhandari**, Aabiskar Regmi, Sanjog Sapkota and Siddartha Gupta, 2025. [Read the paper](https://www.researchgate.net/publication/418397168) · DOI: [10.13140/RG.2.2.27563.68649](https://doi.org/10.13140/RG.2.2.27563.68649)
 
 ## 🏆 Competition Achievements
 
